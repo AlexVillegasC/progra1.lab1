@@ -1,22 +1,26 @@
-#include "../include/Empleado.h"
+#include "../Usuario.h"
 #include <iostream>
 
 int main()
 {
-    Empleado empleado1("Ana", "Soporte");
-    Empleado empleado2("Carlos", "Desarrollo");
-
-    empleado1.mostrarInformacion();
-    empleado2.mostrarInformacion();
-
-    empleado1.setArea("Ciberseguridad");
-
-    std::cout << "\nDespues de actualizar el area:\n";
-    empleado1.mostrarInformacion();
+    Usuario usuario1("Ana", "Lopez", "12-03-1998", "Calle 1", "ana@correo.com");
+    Usuario usuario2("Carlos", "Perez", "05-07-1995", "Calle 2", "carlos@correo.com");
 
     std::cout << "Consulta mediante getter: "
-              << empleado1.getNombre() << '\n';
+              << usuario1.getNombre() << " "
+              << usuario1.getApellidos() << '\n';
 
-	std::cin.get();
+    std::cout << "Correo actual: " << usuario1.getCorreo() << '\n';
+
+    usuario1.setCorreo("ana.lopez@correo.com");
+
+    std::cout << "\nDespues de actualizar el correo:\n";
+    std::cout << usuario1.getCorreo() << '\n';
+
+    std::cout << '\n';
+    usuario1.acceder();
+    usuario2.acceder();
+
+    std::cin.get();
     return 0;
 }
