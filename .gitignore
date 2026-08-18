@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Compilación
+Debug/
+Release/
+x64/
+x86/
+
+# Archivos de compilación de C/C++
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.lastbuildstate
+
+# Visual Studio C++
+*.VC.db
+*.VC.VC.opendb
+*.VC.opendb
+
+# Carpetas intermedias
+obj/
+bin/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
