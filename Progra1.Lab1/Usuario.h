@@ -1,5 +1,4 @@
 #pragma once
-#pragma once
 #include <string>
 
 class Usuario
@@ -10,6 +9,7 @@ private:
     std::string fechaNacimiento;
     std::string direccion;
     std::string correo;
+    bool activo;
 
 public:
     Usuario(std::string nombre,
@@ -30,5 +30,9 @@ public:
     void setDireccion(std::string nuevaDireccion);
     void setCorreo(std::string nuevoCorreo);
 
+    bool getActivo() const;
+    void setActivo(bool nuevoEstado);
+
+    virtual bool puedeAcceder() const;
     virtual void acceder() const;
 };

@@ -12,6 +12,7 @@ Usuario::Usuario(std::string nombre,
     this->fechaNacimiento = fechaNacimiento;
     this->direccion = direccion;
     this->correo = correo;
+    this->activo = true;
 }
 
 std::string Usuario::getNombre() const
@@ -77,6 +78,21 @@ void Usuario::setCorreo(std::string nuevoCorreo)
     {
         correo = nuevoCorreo;
     }
+}
+
+bool Usuario::getActivo() const
+{
+    return activo;
+}
+
+void Usuario::setActivo(bool nuevoEstado)
+{
+    activo = nuevoEstado;
+}
+
+bool Usuario::puedeAcceder() const
+{
+    return activo;
 }
 
 void Usuario::acceder() const

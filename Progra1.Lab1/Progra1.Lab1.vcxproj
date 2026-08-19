@@ -145,9 +145,15 @@
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="Usuario.cpp" />
+    <ClCompile Include="Administrador.cpp" />
+    <ClCompile Include="Invitado.cpp" />
+    <ClCompile Include="Premium.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Usuario.h" />
+    <ClInclude Include="Administrador.h" />
+    <ClInclude Include="Invitado.h" />
+    <ClInclude Include="Premium.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
