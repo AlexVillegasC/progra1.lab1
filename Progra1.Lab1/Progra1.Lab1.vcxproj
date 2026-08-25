@@ -77,7 +77,8 @@
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\Herencia;$(ProjectDir)..\Asociacion;$(ProjectDir)..\Agregacion;$(ProjectDir)..\Composicion;$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -96,7 +97,8 @@
       <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\Herencia;$(ProjectDir)..\Asociacion;$(ProjectDir)..\Agregacion;$(ProjectDir)..\Composicion;$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -113,7 +115,8 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\Herencia;$(ProjectDir)..\Asociacion;$(ProjectDir)..\Agregacion;$(ProjectDir)..\Composicion;$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -132,7 +135,8 @@
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\Herencia;$(ProjectDir)..\Asociacion;$(ProjectDir)..\Agregacion;$(ProjectDir)..\Composicion;$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -144,16 +148,20 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
-    <ClCompile Include="Usuario.cpp" />
-    <ClCompile Include="Administrador.cpp" />
-    <ClCompile Include="Invitado.cpp" />
-    <ClCompile Include="Premium.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Usuario.h" />
-    <ClInclude Include="Administrador.h" />
-    <ClInclude Include="Invitado.h" />
-    <ClInclude Include="Premium.h" />
+    <ProjectReference Include="..\Herencia\Herencia.vcxproj">
+      <Project>{063d908e-4a8e-4df3-9c4f-986a65b3dcf5}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Asociacion\Asociacion.vcxproj">
+      <Project>{E4B8A1C2-7D3F-4E91-B256-1A8C9D0E4F72}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Agregacion\Agregacion.vcxproj">
+      <Project>{F5C9B2D3-8E40-4F02-A367-2B9D0E1F5083}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Composicion\Composicion.vcxproj">
+      <Project>{A6D0C3E4-9F51-6013-D478-3C0E1F206194}</Project>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

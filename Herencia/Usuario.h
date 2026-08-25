@@ -1,6 +1,8 @@
 #pragma once
 #include <string>
 
+namespace Herencia
+{
 class Usuario
 {
 private:
@@ -13,10 +15,10 @@ private:
 
 public:
     Usuario(std::string nombre,
-        std::string apellidos,
-        std::string fechaNacimiento,
-        std::string direccion,
-        std::string correo);
+            std::string apellidos,
+            std::string fechaNacimiento,
+            std::string direccion,
+            std::string correo);
 
     std::string getNombre() const;
     std::string getApellidos() const;
@@ -33,6 +35,9 @@ public:
     bool getActivo() const;
     void setActivo(bool nuevoEstado);
 
+    virtual std::string getTipo() const;
     virtual bool puedeAcceder() const;
     virtual void acceder() const;
+    void mostrar() const;
 };
+}

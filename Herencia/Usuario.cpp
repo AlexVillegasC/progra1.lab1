@@ -1,11 +1,13 @@
-#include "../Usuario.h"
+#include "Usuario.h"
 #include <iostream>
 
+namespace Herencia
+{
 Usuario::Usuario(std::string nombre,
-    std::string apellidos,
-    std::string fechaNacimiento,
-    std::string direccion,
-    std::string correo)
+                 std::string apellidos,
+                 std::string fechaNacimiento,
+                 std::string direccion,
+                 std::string correo)
 {
     this->nombre = nombre;
     this->apellidos = apellidos;
@@ -90,6 +92,11 @@ void Usuario::setActivo(bool nuevoEstado)
     activo = nuevoEstado;
 }
 
+std::string Usuario::getTipo() const
+{
+    return "Usuario";
+}
+
 bool Usuario::puedeAcceder() const
 {
     return activo;
@@ -98,4 +105,15 @@ bool Usuario::puedeAcceder() const
 void Usuario::acceder() const
 {
     std::cout << "Usuario accede con permisos genericos.\n";
+}
+
+void Usuario::mostrar() const
+{
+    std::cout << getNombre() << " " << getApellidos()
+              << " (" << getTipo() << ")\n";
+    std::cout << "  Correo: " << getCorreo()
+              << " | Nacimiento: " << getFechaNacimiento() << '\n';
+    std::cout << "  Direccion: " << getDireccion()
+              << " | Cuenta: " << (getActivo() ? "activa" : "inactiva") << '\n';
+}
 }

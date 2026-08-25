@@ -3,5 +3,9 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Progra1.Lab1/Progra1.Lab1.vcxproj" Id="7f3bbf1c-7c6f-4d6f-baeb-dd3c08e07289" />
+    <Project Path="Herencia/Herencia.vcxproj" Id="063d908e-4a8e-4df3-9c4f-986a65b3dcf5" />
+    <Project Path="Asociacion/Asociacion.vcxproj" Id="e4b8a1c2-7d3f-4e91-b256-1a8c9d0e4f72" />
+    <Project Path="Agregacion/Agregacion.vcxproj" Id="f5c9b2d3-8e40-4f02-a367-2b9d0e1f5083" />
+    <Project Path="Composicion/Composicion.vcxproj" Id="a6d0c3e4-9f51-6013-d478-3c0e1f206194" />
+    <Project Path="Progra1.Lab1/Progra1.Lab1.vcxproj" Id="7f3bbf1c-7c6f-4d6f-baeb-dd3c08e07289" />
 </Solution>

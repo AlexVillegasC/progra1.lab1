@@ -1,6 +1,8 @@
 #include "Invitado.h"
 #include <iostream>
 
+namespace Herencia
+{
 Invitado::Invitado(std::string nombre,
                    std::string apellidos,
                    std::string fechaNacimiento,
@@ -8,6 +10,11 @@ Invitado::Invitado(std::string nombre,
                    std::string correo)
     : Usuario(nombre, apellidos, fechaNacimiento, direccion, correo)
 {
+}
+
+std::string Invitado::getTipo() const
+{
+    return "Invitado";
 }
 
 bool Invitado::puedeAcceder() const
@@ -18,4 +25,5 @@ bool Invitado::puedeAcceder() const
 void Invitado::acceder() const
 {
     std::cout << "Invitado ve contenido limitado.\n";
+}
 }
